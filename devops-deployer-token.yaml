@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: Secret
+metadata:
+  name: devops-deployer-token
+  namespace: default
+  annotations:
+    kubernetes.io/service-account.name: devops-deployer
+type: kubernetes.io/service-account-token

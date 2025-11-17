@@ -1,0 +1,16 @@
+apiVersion: openfaas.com/v1
+kind: Function
+metadata:
+  name: faas-wasm-worker
+  namespace: default
+spec:
+  name: faas-wasm-worker
+  image: jrebaza01/wasm-worker:latest
+  handler: python
+  annotations:
+    com.openfaas.scale.min: "1"
+    com.openfaas.scale.max: "3"
+  limits:
+    memory: "128Mi"
+  requests:
+    memory: "64Mi"
