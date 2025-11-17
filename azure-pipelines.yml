@@ -7,7 +7,7 @@ variables:
   - group: openfaas-vars
 
 pool:
-  vmImage: default
+  name: default
 
 steps:
 
